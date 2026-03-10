@@ -44,7 +44,13 @@ export const recipes: Recipe[] = [
     tips: ["Use sushi-grade fish only", "Rice should be body temperature when shaping", "Keep hands slightly wet to prevent sticking"],
     variations: ["Temaki (hand roll)", "Maki rolls", "Uramaki (inside-out rolls)"],
     similarDishes: ["Maki Sushi", "Temaki", "Chirashi"],
-    imageEmoji: "🍣"
+    imageEmoji: "🍣",
+    imageUrl: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=joNKOiBjEWo",
+    videoTutorialTitle: "How to Make Perfect Nigiri Sushi - Masterclass",
+    chefSecrets: ["The rice must be at body temperature (36-37C) when forming","True sushi masters train for 10+ years on rice alone","Apply wasabi with a light brush stroke, never a glob"],
+    platingTips: ["Arrange on a minimalist wooden board with negative space","Place gari (pickled ginger) to the side, never on top","Soy sauce in a small dish - never pour directly on nigiri"],
+    winePairing: ["Champagne Brut","Chablis","Dry Sake (Junmai Daiginjo)"]
   },
   {
     id: "ramen",
@@ -90,7 +96,13 @@ export const recipes: Recipe[] = [
     tips: ["Boil at rolling boil for creamy white broth", "Use fresh noodles if possible", "Chashu improves with overnight resting"],
     variations: ["Shoyu Ramen", "Shio Ramen", "Miso Ramen", "Tsukemen (dipping)"],
     similarDishes: ["Udon", "Soba", "Vietnamese Pho"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
+    imageUrl: "https://images.unsplash.com/photo-1557872943-16a5ac26437e?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=_yVk4gEqxGQ",
+    videoTutorialTitle: "Professional Tonkotsu Ramen From Scratch",
+    chefSecrets: ["Roll the boil - violent boiling emulsifies fat into broth creating creaminess","Toast your tare (seasoning base) ingredients before combining","Alkaline noodles (kansui) give ramen its signature chew and yellow color"],
+    platingTips: ["Place noodles in center with chopsticks for a neat fold","Arrange toppings in sections around the bowl like a clock","The egg should be halved to show the jammy yolk"],
+    winePairing: ["Japanese Beer (Asahi/Sapporo)","Off-dry Riesling","Junmai Sake"]
   },
   // ITALIAN
   {
@@ -134,7 +146,13 @@ export const recipes: Recipe[] = [
     tips: ["Never use cream in authentic carbonara", "Remove pan from heat before adding eggs to avoid scrambling", "The starchy pasta water is crucial for the sauce"],
     variations: ["Carbonara with pancetta", "Rigatoni alla Carbonara", "Spaghetti with guanciale only"],
     similarDishes: ["Pasta Cacio e Pepe", "Pasta Amatriciana", "Pasta Gricia"],
-    imageEmoji: "🍝"
+    imageEmoji: "🍝",
+    imageUrl: "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=3AAdKl1UYZs",
+    videoTutorialTitle: "Authentic Roman Carbonara - Italian Chef Method",
+    chefSecrets: ["The pan must be OFF heat when you add the egg mixture","Reserve at least 2 cups of pasta water for the sauce","Guanciale must render slowly on low heat for maximum flavor"],
+    platingTips: ["Twirl pasta into a nest using tongs and a ladle","Finish with a generous crack of coarse black pepper","Grate Pecorino tableside for dramatic effect"],
+    winePairing: ["Frascati Superiore","Verdicchio","Pinot Grigio"]
   },
   {
     id: "pizza-margherita",
@@ -178,7 +196,13 @@ export const recipes: Recipe[] = [
     tips: ["Long cold fermentation develops flavor", "Hotter oven = better pizza", "Do not overload with toppings"],
     variations: ["Pizza Marinara (no cheese)", "Pizza Diavola", "White Pizza"],
     similarDishes: ["Focaccia", "Calzone", "Schiacciata"],
-    imageEmoji: "🍕"
+    imageEmoji: "🍕",
+    imageUrl: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=1-SJGQ2HLp8",
+    videoTutorialTitle: "Neapolitan Pizza Dough - True Italian Method",
+    chefSecrets: ["72-hour cold ferment minimum for complex flavor development","Stretch dough using gravity - never use a rolling pin","The cornicione (rim) should be airy with leopard-spotted char marks"],
+    platingTips: ["Cut into 6-8 slices with a pizza wheel, never scissors","Add fresh basil AFTER baking to preserve color and aroma","Serve on a wooden board - never a cold plate"],
+    winePairing: ["Aglianico","Chianti Classico","Nero d Avola"]
   },
   {
     id: "risotto-alla-milanese",
@@ -223,7 +247,13 @@ export const recipes: Recipe[] = [
     tips: ["Never stop stirring", "Keep broth hot in separate pot", "Mantecatura is the secret to creaminess"],
     variations: ["Risotto ai Funghi", "Risotto al Nero di Seppia", "Barley Risotto"],
     similarDishes: ["Spanish Paella", "Turkish Pilaf"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
+    imageUrl: "https://images.unsplash.com/photo-1633964913295-ceb43826e7c1?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=VOKJmg5bMvY",
+    videoTutorialTitle: "Perfect Risotto alla Milanese - Michelin Technique",
+    chefSecrets: ["Toast rice until edges become translucent - takes 3 full minutes","Mantecatura (final butter/cheese emulsion) must be done OFF heat","Perfect texture is all onda - flows like a wave when you tap the plate"],
+    platingTips: ["Tap the plate to spread risotto into a flat disc naturally","Add a final thread of saffron-infused broth on top","Never pile risotto high - it should spread naturally"],
+    winePairing: ["Lugana","Franciacorta Brut","Nebbiolo d Alba"]
   },
   // FRENCH
   {
@@ -273,7 +303,13 @@ export const recipes: Recipe[] = [
     tips: ["Use a full bottle of good Burgundy", "Overnight marination adds depth", "Can be made better the next day"],
     variations: ["Coq au Vin Blanc", "Coq au Riesling", "Turkey version"],
     similarDishes: ["Beef Bourguignon", "Poulet à la Normande", "Boeuf en Daube"],
-    imageEmoji: "🍗"
+    imageEmoji: "🍗",
+    imageUrl: "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=5MU9gVaOR5I",
+    videoTutorialTitle: "Julia Child Classic Coq au Vin",
+    chefSecrets: ["Use an entire bottle of Burgundy - cheap wine makes cheap food","The dish improves dramatically after 24 hours in the fridge","Flambe the cognac for a deeper more complex sauce"],
+    platingTips: ["Serve in the Dutch oven for rustic elegance","Garnish with fresh thyme sprigs and pearl onions","Crusty bread on the side is non-negotiable"],
+    winePairing: ["Burgundy Pinot Noir","Cotes du Rhone","Beaujolais Cru"]
   },
   {
     id: "beef-bourguignon",
@@ -321,7 +357,13 @@ export const recipes: Recipe[] = [
     tips: ["Brown beef in batches to avoid steaming", "Better the next day after flavors meld", "Use a real Burgundy or Pinot Noir"],
     variations: ["Beef in Guinness", "Venison Bourguignon", "Pressure cooker version"],
     similarDishes: ["Coq au Vin", "Boeuf en Daube", "Irish Beef Stew"],
-    imageEmoji: "🥘"
+    imageEmoji: "🥘",
+    imageUrl: "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=olDiE19MFiY",
+    videoTutorialTitle: "Beef Bourguignon - Classic French Stew",
+    chefSecrets: ["Cut beef into 2-inch cubes - too small and they dry out","Pat meat bone dry and sear in batches - never crowd the pan","The fond (brown bits) IS the flavor - deglaze thoroughly"],
+    platingTips: ["Deep wide bowl, sauce ladled around the meat","Scatter fresh parsley just before serving","Buttered egg noodles or crusty baguette alongside"],
+    winePairing: ["Burgundy (same wine used in cooking)","Chateauneuf-du-Pape","Cahors Malbec"]
   },
   // MOROCCAN
   {
@@ -370,7 +412,13 @@ export const recipes: Recipe[] = [
     tips: ["Low and slow is key", "Preserved lemons are essential and cannot be substituted", "The cone lid recirculates steam to keep dish moist"],
     variations: ["Chicken Tagine", "Vegetable Tagine", "Kefta Tagine (meatballs)"],
     similarDishes: ["Persian Khoresh", "Greek Kleftiko", "Indian Korma"],
-    imageEmoji: "🫕"
+    imageEmoji: "🫕",
+    imageUrl: "https://images.unsplash.com/photo-1511690743698-d9d18f7e20f1?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=Gq6YWmDqfHI",
+    videoTutorialTitle: "Moroccan Lamb Tagine with Apricots and Almonds",
+    chefSecrets: ["Toast ras el hanout in dry pan - blooms the essential oils","Preserved lemons add unique fermented citrus depth","Low and slow is critical - 2.5 hours minimum gentle simmer"],
+    platingTips: ["Serve in the tagine pot with lid removed tableside","Scatter toasted almonds and fresh cilantro on top","Fluffy couscous alongside never mixed in"],
+    winePairing: ["Cotes du Rhone Rouge","Moroccan Rose","Grenache"]
   },
   // INDIAN
   {
@@ -422,7 +470,13 @@ export const recipes: Recipe[] = [
     tips: ["Kashmiri chili gives color without too much heat", "Charring the chicken adds smoky depth", "Fenugreek leaves are the secret ingredient"],
     variations: ["Vegan version with paneer", "Chicken Tikka Masala", "Lamb Makhani"],
     similarDishes: ["Chicken Tikka Masala", "Dal Makhani", "Korma"],
-    imageEmoji: "🍛"
+    imageEmoji: "🍛",
+    imageUrl: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=a03U45jFxOI",
+    videoTutorialTitle: "Authentic Butter Chicken (Murgh Makhani) Recipe",
+    chefSecrets: ["Marinate chicken in yogurt and spices for minimum 4 hours","Char the chicken under a broiler before adding to sauce","Finish with honey and kasuri methi (dried fenugreek leaves)"],
+    platingTips: ["Drizzle cream in a spiral pattern on top","Garnish with fresh cilantro and a butter pat","Serve with naan arranged to frame the bowl"],
+    winePairing: ["Viognier","Gewurztraminer","Malbec"]
   },
   {
     id: "biryani",
@@ -521,7 +575,13 @@ export const recipes: Recipe[] = [
     tips: ["Very hot wok is essential", "Don't overfill the wok", "Balance tamarind-sweet-salty to taste"],
     variations: ["Vegetarian Pad Thai", "Pad See Ew", "Pad Kee Mao (Drunken Noodles)"],
     similarDishes: ["Char Kway Teow", "Indonesian Mie Goreng", "Vietnamese Bún Xào"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
+    imageUrl: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=JBq07I-Zlt8",
+    videoTutorialTitle: "Authentic Pad Thai - Thai Street Food Recipe",
+    chefSecrets: ["Soak noodles in room temperature water never hot","The sauce ratio is 3:2:1 - tamarind:fish sauce:palm sugar","High heat and a well-seasoned wok are essential for wok hei"],
+    platingTips: ["Serve on a banana leaf or flat plate","Crushed peanuts and lime wedge on the side always","Bean sprouts and chives should be crisp and fresh"],
+    winePairing: ["Off-dry Riesling","Gewurztraminer","Thai Beer (Singha)"]
   },
   // MEXICAN
   {
@@ -571,7 +631,13 @@ export const recipes: Recipe[] = [
     tips: ["Overnight marination is essential", "The pineapple provides acidity and natural tenderizer", "Cast iron can replicate the charred bits from trompo"],
     variations: ["Tacos de Bistec", "Tacos de Carnitas", "Tacos de Barbacoa"],
     similarDishes: ["Lebanese Shawarma", "Greek Gyros", "Turkish Döner"],
-    imageEmoji: "🌮"
+    imageEmoji: "🌮",
+    imageUrl: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=GBxjYLbJcmg",
+    videoTutorialTitle: "Authentic Tacos al Pastor - Mexican Street Food",
+    chefSecrets: ["Achiote marinade needs dried guajillo and ancho chiles","Slice meat thin and stack on vertical spit for authentic prep","Fresh pineapple caramelized on the plancha is the secret weapon"],
+    platingTips: ["Double corn tortillas always","Diced white onion and fresh cilantro on top","Squeeze of lime and salsa verde on the side"],
+    winePairing: ["Mexican Lager","Torrontes","Tempranillo Rose"]
   },
   // CHINESE
   {
@@ -618,7 +684,13 @@ export const recipes: Recipe[] = [
     tips: ["Air drying is the secret to crispy skin", "Maltose creates the dark lacquer", "Proper inflation between skin and meat ensures even crisping"],
     variations: ["Cantonese Roast Duck", "Shanghai Duck", "Five-spice Duck Legs"],
     similarDishes: ["Hong Kong Roast Duck", "Japanese Duck Rice", "French Duck Confit"],
-    imageEmoji: "🦆"
+    imageEmoji: "🦆",
+    imageUrl: "https://images.unsplash.com/photo-1518492104633-130d0cc84637?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=nVnFnpb7Lxs",
+    videoTutorialTitle: "Peking Duck - The Complete Traditional Method",
+    chefSecrets: ["Air-dry the duck for 24-48 hours in fridge for crispiest skin","The maltose glaze creates the lacquered mahogany finish","Separate skin from meat - they are served as different courses"],
+    platingTips: ["Carve tableside for dramatic presentation","Thin pancakes scallion brushes and hoisin in separate dishes","Skin pieces should be paper-thin and shatteringly crisp"],
+    winePairing: ["Pinot Noir (Burgundy)","Gewurztraminer","Champagne Rose"]
   },
   // ETHIOPIAN
   {
@@ -765,7 +837,13 @@ export const recipes: Recipe[] = [
     tips: ["Each component is seasoned separately", "Dolsot (stone bowl) version creates crispy rice crust", "Mix everything vigorously before eating"],
     variations: ["Dolsot Bibimbap", "Vegetarian Bibimbap", "Yukke Bibimbap (raw beef)"],
     similarDishes: ["Japanese Chirashi", "Hawaiian Poke Bowl", "Chinese Claypot Rice"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
+    imageUrl: "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=6QQ67F8y2b8",
+    videoTutorialTitle: "Korean Bibimbap - Dolsot (Stone Pot) Method",
+    chefSecrets: ["Each vegetable must be seasoned and sauteed separately","The stone pot (dolsot) must be smoking hot for crispy rice","Gochujang sauce: 2 gochujang 1 sesame oil 1 sugar 1 vinegar"],
+    platingTips: ["Arrange vegetables in color-coordinated sections","Sunny-side-up egg in the center","Present unmixed - mixing is done by the diner"],
+    winePairing: ["Off-dry Riesling","Makgeolli (Korean rice wine)","Beaujolais"]
   },
   // AMERICAN
   {
@@ -913,7 +991,13 @@ export const recipes: Recipe[] = [
     tips: ["Don't lift the lid while cooking", "The bottom layer caramelizes and is highly prized", "Blending the pepper base smooth is important"],
     variations: ["Ghanaian Jollof", "Senegalese Thieboudienne", "Baked Jollof"],
     similarDishes: ["Spanish Arroz Rojo", "Iranian Polo Sabzi", "Mexican Red Rice"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
+    imageUrl: "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=bsB4RMiMHFg",
+    videoTutorialTitle: "Best Nigerian Jollof Rice Recipe",
+    chefSecrets: ["Blended scotch bonnet and tomato paste must be fried until oil separates","Par-boil rice before adding to sauce for perfect texture","Party jollof smoky bottom is the most prized part"],
+    platingTips: ["Mound rice high on the plate","Fried plantains and coleslaw on the side","Grilled chicken or peppered fish alongside"],
+    winePairing: ["Pinotage","Chenin Blanc","Nigerian Star Lager"]
   },
   // PERSIAN
   {
@@ -1012,7 +1096,13 @@ export const recipes: Recipe[] = [
     tips: ["Charring the aromatics is what makes pho pho", "Skim the fat and foam constantly", "The broth should be crystal clear"],
     variations: ["Phở Gà (chicken)", "Phở Chay (vegetarian)", "Southern-style pho with more add-ons"],
     similarDishes: ["Japanese Ramen", "Cambodian Kuy Teav", "Malaysian Laksa"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
+    imageUrl: "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=JNmjsEXBJuo",
+    videoTutorialTitle: "Vietnamese Pho Bo - Traditional Beef Pho",
+    chefSecrets: ["Char onions and ginger directly over flame for smoky sweetness","Parboil then rinse bones before making broth","Toast spices in dry pan before adding to broth"],
+    platingTips: ["Raw beef slices should be paper-thin","Herb plate on the side: Thai basil, bean sprouts, lime, chilies","Sriracha and hoisin on the side never mixed into broth"],
+    winePairing: ["Gruner Veltliner","Pinot Gris","Vietnamese Beer (333)"]
   },
   // BRAZILIAN
   {
@@ -1107,7 +1197,13 @@ export const recipes: Recipe[] = [
     tips: ["Use only sushi-grade fresh fish", "Don't over-marinate — 3-5 minutes max", "Leche de tigre is the soul of ceviche"],
     variations: ["Tiradito (Japanese-Peruvian)", "Ceviche Mixto (seafood)", "Vegan Mushroom Ceviche"],
     similarDishes: ["Mexican Aguachile", "Hawaiian Poke", "Japanese Marinated Fish"],
-    imageEmoji: "🐟"
+    imageEmoji: "🐟",
+    imageUrl: "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=byb3mDJKXTQ",
+    videoTutorialTitle: "Peruvian Ceviche - Traditional Lima Style",
+    chefSecrets: ["Use only sushi-grade fresh fish - freshness is non-negotiable","The leche de tigre marinade should be ice cold","Cut fish into uniform 1cm cubes for even cooking"],
+    platingTips: ["Serve in a chilled glass bowl or on a cold plate","Sweet potato slice and cancha corn alongside","Red onion rings and aji amarillo on top"],
+    winePairing: ["Peruvian Pisco Sour","Sauvignon Blanc","Albarino"]
   },
   // SOUTH AFRICAN
   {
@@ -1249,6 +1345,12 @@ export const recipes: Recipe[] = [
     tips: ["Hot chickpeas + ice water = silkiest hummus", "Blend at least 5 minutes for truly smooth texture", "Removing skins makes enormous difference"],
     variations: ["Hummus with Meat (kawareh)", "Roasted Garlic Hummus", "Black Bean Hummus"],
     similarDishes: ["Baba Ganoush", "Muhammara (red pepper dip)", "Labneh"],
-    imageEmoji: "🫘"
+    imageEmoji: "🫘",
+    imageUrl: "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=800&q=80",
+    videoTutorialUrl: "https://www.youtube.com/watch?v=o8gaFNnLzjQ",
+    videoTutorialTitle: "The Creamiest Hummus - Israeli Style",
+    chefSecrets: ["Hot chickpeas + ice-cold water = silkiest possible texture","Blend for a full 5 minutes minimum","Removing chickpea skins makes an enormous difference"],
+    platingTips: ["Create a well in center with the back of a spoon in a spiral","Pool extra virgin olive oil in the well","Garnish with whole chickpeas paprika and fresh parsley"],
+    winePairing: ["Israeli Sauvignon Blanc","Vermentino","Rose"]
   },
 ];

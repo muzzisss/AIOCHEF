@@ -10,6 +10,7 @@ export interface Country {
   cookingStyles: string[];
   keyIngredients: string[];
   dishCount: number;
+  imageUrl?: string;
 }
 
 export interface Recipe {
@@ -37,6 +38,12 @@ export interface Recipe {
   variations: string[];
   similarDishes: string[];
   imageEmoji: string;
+  imageUrl?: string;
+  videoTutorialUrl?: string;
+  videoTutorialTitle?: string;
+  platingTips?: string[];
+  winePairing?: string[];
+  chefSecrets?: string[];
 }
 
 export interface Ingredient {
@@ -83,6 +90,8 @@ export interface Technique {
   tips: string[];
   relatedRecipes: string[];
   scienceExplanation: string;
+  videoUrl?: string;
+  videoTitle?: string;
 }
 
 export interface Course {
