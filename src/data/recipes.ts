@@ -44,7 +44,7 @@ export const recipes: Recipe[] = [
     tips: ["Use sushi-grade fish only", "Rice should be body temperature when shaping", "Keep hands slightly wet to prevent sticking"],
     variations: ["Temaki (hand roll)", "Maki rolls", "Uramaki (inside-out rolls)"],
     similarDishes: ["Maki Sushi", "Temaki", "Chirashi"],
-    imageEmoji: "🍣"
+    imageEmoji: "🍣",
     imageUrl: "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=joNKOiBjEWo",
     videoTutorialTitle: "How to Make Perfect Nigiri Sushi - Masterclass",
@@ -96,7 +96,7 @@ export const recipes: Recipe[] = [
     tips: ["Boil at rolling boil for creamy white broth", "Use fresh noodles if possible", "Chashu improves with overnight resting"],
     variations: ["Shoyu Ramen", "Shio Ramen", "Miso Ramen", "Tsukemen (dipping)"],
     similarDishes: ["Udon", "Soba", "Vietnamese Pho"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
     imageUrl: "https://images.unsplash.com/photo-1557872943-16a5ac26437e?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=_yVk4gEqxGQ",
     videoTutorialTitle: "Professional Tonkotsu Ramen From Scratch",
@@ -146,7 +146,7 @@ export const recipes: Recipe[] = [
     tips: ["Never use cream in authentic carbonara", "Remove pan from heat before adding eggs to avoid scrambling", "The starchy pasta water is crucial for the sauce"],
     variations: ["Carbonara with pancetta", "Rigatoni alla Carbonara", "Spaghetti with guanciale only"],
     similarDishes: ["Pasta Cacio e Pepe", "Pasta Amatriciana", "Pasta Gricia"],
-    imageEmoji: "🍝"
+    imageEmoji: "🍝",
     imageUrl: "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=3AAdKl1UYZs",
     videoTutorialTitle: "Authentic Roman Carbonara - Italian Chef Method",
@@ -196,7 +196,7 @@ export const recipes: Recipe[] = [
     tips: ["Long cold fermentation develops flavor", "Hotter oven = better pizza", "Do not overload with toppings"],
     variations: ["Pizza Marinara (no cheese)", "Pizza Diavola", "White Pizza"],
     similarDishes: ["Focaccia", "Calzone", "Schiacciata"],
-    imageEmoji: "🍕"
+    imageEmoji: "🍕",
     imageUrl: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=1-SJGQ2HLp8",
     videoTutorialTitle: "Neapolitan Pizza Dough - True Italian Method",
@@ -247,7 +247,7 @@ export const recipes: Recipe[] = [
     tips: ["Never stop stirring", "Keep broth hot in separate pot", "Mantecatura is the secret to creaminess"],
     variations: ["Risotto ai Funghi", "Risotto al Nero di Seppia", "Barley Risotto"],
     similarDishes: ["Spanish Paella", "Turkish Pilaf"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
     imageUrl: "https://images.unsplash.com/photo-1633964913295-ceb43826e7c1?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=VOKJmg5bMvY",
     videoTutorialTitle: "Perfect Risotto alla Milanese - Michelin Technique",
@@ -303,7 +303,7 @@ export const recipes: Recipe[] = [
     tips: ["Use a full bottle of good Burgundy", "Overnight marination adds depth", "Can be made better the next day"],
     variations: ["Coq au Vin Blanc", "Coq au Riesling", "Turkey version"],
     similarDishes: ["Beef Bourguignon", "Poulet à la Normande", "Boeuf en Daube"],
-    imageEmoji: "🍗"
+    imageEmoji: "🍗",
     imageUrl: "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=5MU9gVaOR5I",
     videoTutorialTitle: "Julia Child Classic Coq au Vin",
@@ -357,7 +357,7 @@ export const recipes: Recipe[] = [
     tips: ["Brown beef in batches to avoid steaming", "Better the next day after flavors meld", "Use a real Burgundy or Pinot Noir"],
     variations: ["Beef in Guinness", "Venison Bourguignon", "Pressure cooker version"],
     similarDishes: ["Coq au Vin", "Boeuf en Daube", "Irish Beef Stew"],
-    imageEmoji: "🥘"
+    imageEmoji: "🥘",
     imageUrl: "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=olDiE19MFiY",
     videoTutorialTitle: "Beef Bourguignon - Classic French Stew",
@@ -412,7 +412,7 @@ export const recipes: Recipe[] = [
     tips: ["Low and slow is key", "Preserved lemons are essential and cannot be substituted", "The cone lid recirculates steam to keep dish moist"],
     variations: ["Chicken Tagine", "Vegetable Tagine", "Kefta Tagine (meatballs)"],
     similarDishes: ["Persian Khoresh", "Greek Kleftiko", "Indian Korma"],
-    imageEmoji: "🫕"
+    imageEmoji: "🫕",
     imageUrl: "https://images.unsplash.com/photo-1511690743698-d9d18f7e20f1?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=Gq6YWmDqfHI",
     videoTutorialTitle: "Moroccan Lamb Tagine with Apricots and Almonds",
@@ -470,7 +470,7 @@ export const recipes: Recipe[] = [
     tips: ["Kashmiri chili gives color without too much heat", "Charring the chicken adds smoky depth", "Fenugreek leaves are the secret ingredient"],
     variations: ["Vegan version with paneer", "Chicken Tikka Masala", "Lamb Makhani"],
     similarDishes: ["Chicken Tikka Masala", "Dal Makhani", "Korma"],
-    imageEmoji: "🍛"
+    imageEmoji: "🍛",
     imageUrl: "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=a03U45jFxOI",
     videoTutorialTitle: "Authentic Butter Chicken (Murgh Makhani) Recipe",
@@ -575,7 +575,7 @@ export const recipes: Recipe[] = [
     tips: ["Very hot wok is essential", "Don't overfill the wok", "Balance tamarind-sweet-salty to taste"],
     variations: ["Vegetarian Pad Thai", "Pad See Ew", "Pad Kee Mao (Drunken Noodles)"],
     similarDishes: ["Char Kway Teow", "Indonesian Mie Goreng", "Vietnamese Bún Xào"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
     imageUrl: "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=JBq07I-Zlt8",
     videoTutorialTitle: "Authentic Pad Thai - Thai Street Food Recipe",
@@ -631,7 +631,7 @@ export const recipes: Recipe[] = [
     tips: ["Overnight marination is essential", "The pineapple provides acidity and natural tenderizer", "Cast iron can replicate the charred bits from trompo"],
     variations: ["Tacos de Bistec", "Tacos de Carnitas", "Tacos de Barbacoa"],
     similarDishes: ["Lebanese Shawarma", "Greek Gyros", "Turkish Döner"],
-    imageEmoji: "🌮"
+    imageEmoji: "🌮",
     imageUrl: "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=GBxjYLbJcmg",
     videoTutorialTitle: "Authentic Tacos al Pastor - Mexican Street Food",
@@ -684,7 +684,7 @@ export const recipes: Recipe[] = [
     tips: ["Air drying is the secret to crispy skin", "Maltose creates the dark lacquer", "Proper inflation between skin and meat ensures even crisping"],
     variations: ["Cantonese Roast Duck", "Shanghai Duck", "Five-spice Duck Legs"],
     similarDishes: ["Hong Kong Roast Duck", "Japanese Duck Rice", "French Duck Confit"],
-    imageEmoji: "🦆"
+    imageEmoji: "🦆",
     imageUrl: "https://images.unsplash.com/photo-1518492104633-130d0cc84637?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=nVnFnpb7Lxs",
     videoTutorialTitle: "Peking Duck - The Complete Traditional Method",
@@ -837,7 +837,7 @@ export const recipes: Recipe[] = [
     tips: ["Each component is seasoned separately", "Dolsot (stone bowl) version creates crispy rice crust", "Mix everything vigorously before eating"],
     variations: ["Dolsot Bibimbap", "Vegetarian Bibimbap", "Yukke Bibimbap (raw beef)"],
     similarDishes: ["Japanese Chirashi", "Hawaiian Poke Bowl", "Chinese Claypot Rice"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
     imageUrl: "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=6QQ67F8y2b8",
     videoTutorialTitle: "Korean Bibimbap - Dolsot (Stone Pot) Method",
@@ -991,7 +991,7 @@ export const recipes: Recipe[] = [
     tips: ["Don't lift the lid while cooking", "The bottom layer caramelizes and is highly prized", "Blending the pepper base smooth is important"],
     variations: ["Ghanaian Jollof", "Senegalese Thieboudienne", "Baked Jollof"],
     similarDishes: ["Spanish Arroz Rojo", "Iranian Polo Sabzi", "Mexican Red Rice"],
-    imageEmoji: "🍚"
+    imageEmoji: "🍚",
     imageUrl: "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=bsB4RMiMHFg",
     videoTutorialTitle: "Best Nigerian Jollof Rice Recipe",
@@ -1096,7 +1096,7 @@ export const recipes: Recipe[] = [
     tips: ["Charring the aromatics is what makes pho pho", "Skim the fat and foam constantly", "The broth should be crystal clear"],
     variations: ["Phở Gà (chicken)", "Phở Chay (vegetarian)", "Southern-style pho with more add-ons"],
     similarDishes: ["Japanese Ramen", "Cambodian Kuy Teav", "Malaysian Laksa"],
-    imageEmoji: "🍜"
+    imageEmoji: "🍜",
     imageUrl: "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=JNmjsEXBJuo",
     videoTutorialTitle: "Vietnamese Pho Bo - Traditional Beef Pho",
@@ -1197,7 +1197,7 @@ export const recipes: Recipe[] = [
     tips: ["Use only sushi-grade fresh fish", "Don't over-marinate — 3-5 minutes max", "Leche de tigre is the soul of ceviche"],
     variations: ["Tiradito (Japanese-Peruvian)", "Ceviche Mixto (seafood)", "Vegan Mushroom Ceviche"],
     similarDishes: ["Mexican Aguachile", "Hawaiian Poke", "Japanese Marinated Fish"],
-    imageEmoji: "🐟"
+    imageEmoji: "🐟",
     imageUrl: "https://images.unsplash.com/photo-1535399831218-d5bd36d1a6b3?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=byb3mDJKXTQ",
     videoTutorialTitle: "Peruvian Ceviche - Traditional Lima Style",
@@ -1345,7 +1345,7 @@ export const recipes: Recipe[] = [
     tips: ["Hot chickpeas + ice water = silkiest hummus", "Blend at least 5 minutes for truly smooth texture", "Removing skins makes enormous difference"],
     variations: ["Hummus with Meat (kawareh)", "Roasted Garlic Hummus", "Black Bean Hummus"],
     similarDishes: ["Baba Ganoush", "Muhammara (red pepper dip)", "Labneh"],
-    imageEmoji: "🫘"
+    imageEmoji: "🫘",
     imageUrl: "https://images.unsplash.com/photo-1577805947697-89e18249d767?w=800&q=80",
     videoTutorialUrl: "https://www.youtube.com/watch?v=o8gaFNnLzjQ",
     videoTutorialTitle: "The Creamiest Hummus - Israeli Style",
